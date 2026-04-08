@@ -1,0 +1,20 @@
+{
+  "name": "productivity-master",
+  "version": "1.0.0",
+  "description": "超级效率引擎——融合 personal-productivity × productivity-automation-kit",
+  "source": "personal-productivity + productivity-automation-kit",
+  "author": "productivity-master",
+  "features": [
+    "效率诊断咨询（四问法）",
+    "时间块管理",
+    "任务管理系统（MIT+2分钟法则）",
+    "艾森豪威尔矩阵",
+    "能量管理",
+    "拖延诊断与克服",
+    "自动化工作流设计模板",
+    "预置工作流（内容/周报/客户/数据）",
+    "ROI计算",
+    "数据整理自动化",
+    "每周/每日规划流程"
+  ]
+}

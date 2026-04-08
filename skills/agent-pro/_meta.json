@@ -1,0 +1,20 @@
+{
+  "name": "agent-pro",
+  "version": "1.0.0",
+  "description": "超级智能体引擎——融合 proactive-agent × self-improving-agent",
+  "source": "proactive-agent + self-improving-agent",
+  "author": "agent-pro",
+  "features": [
+    "WAL预写日志协议",
+    "Working Buffer危险区捕获",
+    "Compaction上下文恢复",
+    "ADL防漂移法则",
+    "VFM价值评分",
+    "Relentless Resourcefulness",
+    "学习日志系统（LEARNINGS/ERRORS/FEATURE_REQUESTS）",
+    "Autonomous vs Prompted Crons",
+    "Verify Implementation Not Intent",
+    "Tool Migration Checklist",
+    "安全强化"
+  ]
+}

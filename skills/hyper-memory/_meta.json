@@ -1,0 +1,18 @@
+{
+  "name": "hyper-memory",
+  "version": "1.0.0",
+  "description": "超级记忆引擎——融合9种记忆技能精华",
+  "source": "cognitive-memory + cortex-engine + memory-qdrant + memory-manager + memory-curator + memory-dream + fluid-memory + elite-longterm-memory + cortex-engine",
+  "author": "hyper-memory",
+  "features": [
+    "4层记忆架构（情景/语义/程序/金库）",
+    "触发词自动分类存储",
+    "衰减遗忘模型",
+    "FSRS间隔重复",
+    "向量语义搜索",
+    "反思内省循环",
+    "睡眠记忆整合",
+    "Git审计",
+    "多智能体共享"
+  ]
+}

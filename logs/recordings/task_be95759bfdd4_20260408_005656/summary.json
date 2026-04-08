@@ -1,0 +1,21 @@
+{
+  "task_id": "task_be95759bfdd4",
+  "start_time": "2026-04-08T00:56:56",
+  "end_time": "2026-04-08T00:57:45.525829",
+  "trajectory": {
+    "total_steps": 0,
+    "success_count": 0,
+    "success_rate": 0.0,
+    "by_backend": {},
+    "by_tool": {}
+  },
+  "agent_actions": {
+    "total_actions": 1,
+    "by_agent": {
+      "OpenSpace-GroundingAgent": 1
+    },
+    "by_type": {
+      "execute": 1
+    }
+  }
+}
